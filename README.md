@@ -14,6 +14,8 @@
 
 📧 2664995454@qq.com
 VX：2664995454
+
+[🎧 打开互动作品集（声音设计 · 在线试听）](https://fanslinz-hue.github.io/fanslinz-hue/)
 </div>
 
 ---
