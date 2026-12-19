@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile.jpg" width="180" style="border-radius:50%; box-shadow:0 0 0 4px #ffffff, 0 6px 18px rgba(0,0,0,.18);" alt="Fae 张凡" />
+<img src="profile.jpg" width="200" style="border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,.18);" alt="Fae 张凡" />
 
 # 👋 Hi, I'm Fae（张凡）
 
